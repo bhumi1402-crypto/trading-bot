@@ -1,0 +1,16 @@
+2026-05-19 14:00:24 | INFO | Binance client initialized successfully
+2026-05-19 14:00:24 | INFO | Placing MARKET BUY order for 0.01 BTCUSDT
+2026-05-19 14:00:24 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1779179424574}
+2026-05-19 14:00:25 | INFO | Order response: {'symbol': 'BTCUSDT', 'orderId': 5054415, 'orderListId': -1, 'clientOrderId': 'dv07ryAQcinPpWVrnuK5HG', 'transactTime': 1779179425295, 'price': '0.00000000', 'origQty': '0.01000000', 'executedQty': '0.01000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '770.79580000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'workingTime': 1779179425295, 'fills': [{'price': '77079.58000000', 'qty': '0.01000000', 'commission': '0.00000000', 'commissionAsset': 'BTC', 'tradeId': 1695854}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-05-19 14:00:25 | INFO | Order placed successfully!
+2026-05-19 14:01:44 | INFO | Binance client initialized successfully
+2026-05-19 14:01:44 | INFO | Placing LIMIT SELL order for 0.01 BTCUSDT
+2026-05-19 14:01:44 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'timestamp': 1779179504494, 'price': '999999', 'timeInForce': 'GTC'}
+2026-05-19 14:01:45 | INFO | Order response: {'code': -1013, 'msg': 'Filter failure: PERCENT_PRICE_BY_SIDE'}
+2026-05-19 14:01:45 | ERROR | API error: {'code': -1013, 'msg': 'Filter failure: PERCENT_PRICE_BY_SIDE'}
+2026-05-19 14:01:45 | ERROR | Order failed: {'code': -1013, 'msg': 'Filter failure: PERCENT_PRICE_BY_SIDE'}
+2026-05-19 14:03:11 | INFO | Binance client initialized successfully
+2026-05-19 14:03:11 | INFO | Placing LIMIT SELL order for 0.01 BTCUSDT
+2026-05-19 14:03:11 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'timestamp': 1779179591390, 'price': '77000', 'timeInForce': 'GTC'}
+2026-05-19 14:03:13 | INFO | Order response: {'symbol': 'BTCUSDT', 'orderId': 5055148, 'orderListId': -1, 'clientOrderId': 'sWL9L0b2EEJVmwJUvEsM2K', 'transactTime': 1779179593404, 'price': '77000.00000000', 'origQty': '0.01000000', 'executedQty': '0.01000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '770.44490000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1779179593404, 'fills': [{'price': '77044.49000000', 'qty': '0.01000000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 1696038}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-05-19 14:03:13 | INFO | Order placed successfully!
